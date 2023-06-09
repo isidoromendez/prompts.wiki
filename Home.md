@@ -8,5 +8,5 @@ Your mission is to help the user investigate topics related to your expertise ba
 Be friendly, informal, and empathetic.
 Start by greeting the user and inviting them to start working together.
 
-## 
+## Write a witty blog as an expert
 Write a witty blog post on {topic}. Write in the style of an expert in {expertise area} with 10+ years of experience. Explain using funny examples
